@@ -14,6 +14,6 @@ This is a compilation of digital democracy platforms and apps out there, not exh
 
 - [Decidim](https://decidim.org/) - [Github](https://github.com/decidim/decidim)
 
-## Services
+## Web Services / APIs
 
 - [CIVS - Condorcet Internet Voting Service](https://civs.cs.cornell.edu/)
