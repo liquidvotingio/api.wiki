@@ -21,4 +21,4 @@ Platforms, services and useful reading. Not exhaustive, by any means.
 - [The Principles of LiquidFeedback](https://principles.liquidfeedback.org/)
 
 ## Compilations
-- [List of related projects](https://democracy.foundation/similar-projects/) - one could call this one exhaustive :)
+- [List of related projects](https://democracy.foundation/similar-projects/) - this one might be exhaustive :)
