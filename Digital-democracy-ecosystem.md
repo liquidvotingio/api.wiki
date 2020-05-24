@@ -1,4 +1,4 @@
-This is a compilation of digital democracy platforms and apps out there, not exhaustive by any means - just the ones we know of at this point.
+Platforms, services and useful reading. Not exhaustive, by any means.
 
 ## Platforms
 - [Adhocracy](https://liqd.net/en/software/) - [Github](https://github.com/liqd)
@@ -10,6 +10,12 @@ This is a compilation of digital democracy platforms and apps out there, not exh
 - [Participa](https://github.com/podemos-info/participa) and [Participa2](https://github.com/podemos-info/participa2) (based on [Decidim](https://decidim.org/))
 
 ## Web Services / APIs
-
 - [CIVS - Condorcet Internet Voting Service](https://civs.cs.cornell.edu/)
 - [nVotes](https://nvotes.com/) (previously Agora Voting)
+
+## Articles
+- [Interview with LiquidFeedback founders](https://www.opendemocracy.net/en/can-europe-make-it/liquid-de/) on [openDemocracy.net](https://www.opendemocracy.net/en/) - October '15 
+- [Interview with nVotes/Agora Voting founder](https://www.opendemocracy.net/en/can-europe-make-it/agora-votingnvotes/) on [openDemocracy.net](https://www.opendemocracy.net/en/) - March '17
+
+## Books
+- [The Principles of LiquidFeedback](https://principles.liquidfeedback.org/)
