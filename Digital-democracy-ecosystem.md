@@ -9,6 +9,7 @@ Platforms, services and useful reading. Not exhaustive, by any means.
 - [LiquidFeedback](https://liquidfeedback.org/)
 - [Lutece](https://fr.lutece.paris.fr/fr/) -[Github](https://github.com/lutece-platform)
 - [Participa](https://github.com/podemos-info/participa) and [Participa2](https://github.com/podemos-info/participa2) (based on [Decidim](https://decidim.org/))
+- [Rousseau](https://rousseau.movimento5stelle.it/) - [Github](https://github.com/associazione-rousseau)
 
 ## Web Services / APIs
 - [CIVS - Condorcet Internet Voting Service](https://civs.cs.cornell.edu/)
