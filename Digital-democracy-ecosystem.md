@@ -7,6 +7,7 @@ Platforms, services and useful reading. Not exhaustive, by any means.
 - [Democracy.earth](https://democracy.earth/) - [Github](https://github.com/DemocracyEarth)
 - [demokratie-live](https://www.democracy-deutschland.de/) - [Github](https://github.com/demokratie-live/)
 - [LiquidFeedback](https://liquidfeedback.org/)
+- [Lutece](https://fr.lutece.paris.fr/fr/) -[Github](https://github.com/lutece-platform)
 - [Participa](https://github.com/podemos-info/participa) and [Participa2](https://github.com/podemos-info/participa2) (based on [Decidim](https://decidim.org/))
 
 ## Web Services / APIs
