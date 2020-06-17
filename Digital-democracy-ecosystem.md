@@ -18,6 +18,14 @@ Platforms, services and useful reading. Not exhaustive, by any means.
 ## Articles
 - [Interview with LiquidFeedback founders](https://www.opendemocracy.net/en/can-europe-make-it/liquid-de/) on [openDemocracy.net](https://www.opendemocracy.net/en/) - October '15 
 - [Interview with nVotes/Agora Voting founder](https://www.opendemocracy.net/en/can-europe-make-it/agora-votingnvotes/) on [openDemocracy.net](https://www.opendemocracy.net/en/) - March '17
+Academic / institutional references:
+
+## Academic papers, initiatives and reports
+- https://medium.com/participo/available-now-oecd-catching-the-deliberative-wave-report-2a922f3144ed
+- https://www.igi-global.com/article/digital-participatory-platforms-for-civic-engagement-a-new-way-of--participating-in-society/244197 (we have a copy)
+- https://mysmartquartier.eu/
+- http://www.derecho.uba.ar/investigacion/documentos/2019-de-la-democracia-participativa-a-la-deliberacion-inclusiva.pdf
+
 
 ## Books
 - [The Principles of LiquidFeedback](https://principles.liquidfeedback.org/)
