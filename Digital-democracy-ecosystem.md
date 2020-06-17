@@ -24,3 +24,4 @@ Platforms, services and useful reading. Not exhaustive, by any means.
 
 ## Compilations
 - [List of related projects](https://democracy.foundation/similar-projects/) on [The Democracy Foundation](https://democracy.foundation/)- this one might be exhaustive :)
+- [Engagement tech list](https://civictech.guide/listing-category/civic-tech/) by [Civic Hall](https://civichall.org/)
