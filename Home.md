@@ -1,3 +1,5 @@
-Early beginnings. Anything hard to figure out from browsing the API through a GraphQL app, or from looking at the tests.
+Early beginnings. So far just notes on anything hard to figure out after the checking out the [website](https://liquidvoting.io/), the [README](https://github.com/liquidvotingio/api), and from browsing the API through a GraphQL app, and lastly from looking at the tests.
+
+This will grow to be more exhaustive, though, with time.
 
 [API Constraints](API-Constraints)
