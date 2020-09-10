@@ -1,5 +1,3 @@
-Early beginnings. Anything hard to figure out from browsing the API through a GraphQL app, or from looking at the tests.
-
 ## Delegation constraints
 
 ### At any given moment a given participant can only have, as a delegator:
