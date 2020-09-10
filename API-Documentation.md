@@ -2,7 +2,7 @@ Early beginnings. Anything hard to figure out from browsing the API through a Gr
 
 ## Delegation rules
 
-At any given moment a given participant can only have, as a delegator:
+### At any given moment a given participant can only have, as a delegator:
 
 A single global delegation.
 
@@ -10,8 +10,10 @@ Multiple proposal-specific delegations, as long as:
 - they're to delegates other than the global delegate
 - and each delegation has a different proposal
 
-At no point can a delegator have:
+### At no point can a delegator have:
 
-- two global delegations
-- a global delegation and a proposal-specifc delegation to the same delegate
-- two proposal-specific delegations with the same proposal url
+Two global delegations.
+
+A global delegation and a proposal-specifc delegation to the same delegate.
+
+Two proposal-specific delegations with the same proposal url.
