@@ -2,5 +2,5 @@ Early beginnings. So far just notes on anything hard to figure out after the che
 
 This will grow to be more exhaustive, though, with time. And eventually will be moved to its own home on the website.
 
-[API Constraints](API-Constraints)
-[Notes on inline docs wording](Notes-on-inline-docs-wording)
+- [API Constraints](API-Constraints)
+- [Notes on inline docs wording](Notes-on-inline-docs-wording)
